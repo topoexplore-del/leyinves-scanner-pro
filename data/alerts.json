@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01 00:38:28 (Hora Colombia)",
+  "checked_at": "2026-12-01 05:31:27 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
@@ -10,20 +10,97 @@
     "drawdown_52w_pct": -5.93,
     "realized_vol_20d": 32.0
   },
-  "confirmed": 1,
+  "confirmed": 5,
   "signals": [
     {
-      "ticker": "SPGI",
-      "composite": 64,
+      "ticker": "CBOE",
+      "composite": 85,
       "prob": 95,
-      "buffett": 90,
-      "mos": -65.3,
-      "rs_rank": 46,
+      "buffett": 85,
+      "mos": -62.6,
+      "rs_rank": 49,
       "zones": {
-        "entry": 457.37,
-        "tp1": 468.59,
-        "tp2": 479.81,
-        "sl": 440.54
+        "entry": 355.1,
+        "tp1": 366.93,
+        "tp2": 378.76,
+        "sl": 337.36
+      },
+      "periods": [
+        "1 Mes",
+        "3 Meses",
+        "6 Meses",
+        "1 A\u00f1o"
+      ]
+    },
+    {
+      "ticker": "GWW",
+      "composite": 85,
+      "prob": 95,
+      "buffett": 70,
+      "mos": -78.5,
+      "rs_rank": 47,
+      "zones": {
+        "entry": 1421.89,
+        "tp1": 1457.03,
+        "tp2": 1492.17,
+        "sl": 1369.18
+      },
+      "periods": [
+        "1 Semana",
+        "1 Mes",
+        "3 Meses",
+        "6 Meses"
+      ]
+    },
+    {
+      "ticker": "NDAQ",
+      "composite": 76,
+      "prob": 95,
+      "buffett": 70,
+      "mos": -61.2,
+      "rs_rank": 47,
+      "zones": {
+        "entry": 108.64,
+        "tp1": 111.09,
+        "tp2": 113.54,
+        "sl": 104.97
+      },
+      "periods": [
+        "1 Semana",
+        "3 Meses",
+        "6 Meses"
+      ]
+    },
+    {
+      "ticker": "A",
+      "composite": 69,
+      "prob": 95,
+      "buffett": 85,
+      "mos": -68.7,
+      "rs_rank": 49,
+      "zones": {
+        "entry": 179.59,
+        "tp1": 185.14,
+        "tp2": 190.69,
+        "sl": 171.27
+      },
+      "periods": [
+        "1 Semana",
+        "3 Meses"
+      ]
+    },
+    {
+      "ticker": "EL",
+      "composite": 56,
+      "prob": 95,
+      "buffett": 35,
+      "mos": -86.2,
+      "rs_rank": 48,
+      "zones": {
+        "entry": 113.64,
+        "tp1": 117.98,
+        "tp2": 122.32,
+        "sl": 107.13
       },
       "periods": [
         "1 Semana",
@@ -34,9 +111,9 @@
   ],
   "watchlist": [
     {
-      "ticker": "QNST",
+      "ticker": "EOG",
       "failed": [
-        "Analysis"
+        "Entry Zones"
       ]
     },
     {
@@ -46,19 +123,25 @@
       ]
     },
     {
-      "ticker": "CBOE",
+      "ticker": "META",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "RL",
+      "ticker": "ACN",
       "failed": [
-        "Analysis"
+        "Entry Zones"
       ]
     },
     {
       "ticker": "STZ",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "RDDT",
       "failed": [
         "Radar"
       ]
@@ -88,7 +171,19 @@
       ]
     },
     {
+      "ticker": "SEZL",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "EXPD",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "POWL",
       "failed": [
         "Radar"
       ]
@@ -100,27 +195,9 @@
       ]
     },
     {
-      "ticker": "FMX",
+      "ticker": "GRMN",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "MMM",
-      "failed": [
-        "Analysis"
-      ]
-    },
-    {
-      "ticker": "WM",
-      "failed": [
-        "Analysis"
-      ]
-    },
-    {
-      "ticker": "MDLZ",
-      "failed": [
-        "Analysis"
       ]
     }
   ]
