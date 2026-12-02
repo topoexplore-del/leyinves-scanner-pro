@@ -1,49 +1,29 @@
 {
-  "checked_at": "2026-12-02 08:01:50 (Hora Colombia)",
+  "checked_at": "2026-12-02 12:26:35 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
     "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
     "spy_price": 739.05,
-    "spy_sma200": 731.58,
-    "spy_vs_sma200_pct": 1.02,
+    "spy_sma200": 731.89,
+    "spy_vs_sma200_pct": 0.98,
     "drawdown_52w_pct": -5.14,
     "realized_vol_20d": 32.2
   },
-  "confirmed": 5,
+  "confirmed": 3,
   "signals": [
     {
-      "ticker": "CBOE",
+      "ticker": "TOST",
       "composite": 85,
       "prob": 95,
-      "buffett": 85,
-      "mos": -62.6,
-      "rs_rank": 49,
+      "buffett": 35,
+      "mos": -74.5,
+      "rs_rank": 45,
       "zones": {
-        "entry": 355.1,
-        "tp1": 366.93,
-        "tp2": 378.76,
-        "sl": 337.36
-      },
-      "periods": [
-        "1 Mes",
-        "3 Meses",
-        "6 Meses",
-        "1 A\u00f1o"
-      ]
-    },
-    {
-      "ticker": "GWW",
-      "composite": 85,
-      "prob": 95,
-      "buffett": 70,
-      "mos": -78.5,
-      "rs_rank": 47,
-      "zones": {
-        "entry": 1421.89,
-        "tp1": 1457.03,
-        "tp2": 1492.17,
-        "sl": 1369.18
+        "entry": 34.82,
+        "tp1": 36.25,
+        "tp2": 37.68,
+        "sl": 32.67
       },
       "periods": [
         "1 Semana",
@@ -57,32 +37,13 @@
       "composite": 76,
       "prob": 95,
       "buffett": 70,
-      "mos": -61.2,
-      "rs_rank": 47,
+      "mos": -61.9,
+      "rs_rank": 48,
       "zones": {
-        "entry": 108.64,
-        "tp1": 111.09,
-        "tp2": 113.54,
-        "sl": 104.97
-      },
-      "periods": [
-        "1 Semana",
-        "3 Meses",
-        "6 Meses"
-      ]
-    },
-    {
-      "ticker": "A",
-      "composite": 69,
-      "prob": 95,
-      "buffett": 85,
-      "mos": -68.7,
-      "rs_rank": 49,
-      "zones": {
-        "entry": 179.59,
-        "tp1": 185.14,
-        "tp2": 190.69,
-        "sl": 171.27
+        "entry": 110.56,
+        "tp1": 113.01,
+        "tp2": 115.46,
+        "sl": 106.89
       },
       "periods": [
         "1 Semana",
@@ -94,13 +55,13 @@
       "composite": 56,
       "prob": 95,
       "buffett": 35,
-      "mos": -86.2,
+      "mos": -86.3,
       "rs_rank": 48,
       "zones": {
-        "entry": 113.64,
-        "tp1": 117.98,
-        "tp2": 122.32,
-        "sl": 107.13
+        "entry": 115.19,
+        "tp1": 119.42,
+        "tp2": 123.65,
+        "sl": 108.84
       },
       "periods": [
         "1 Semana",
@@ -111,13 +72,25 @@
   ],
   "watchlist": [
     {
-      "ticker": "EOG",
+      "ticker": "APA",
       "failed": [
         "Entry Zones"
       ]
     },
     {
-      "ticker": "DECK",
+      "ticker": "BBY",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "CF",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
@@ -129,9 +102,9 @@
       ]
     },
     {
-      "ticker": "ACN",
+      "ticker": "NXPI",
       "failed": [
-        "Entry Zones"
+        "Radar"
       ]
     },
     {
@@ -153,19 +126,13 @@
       ]
     },
     {
-      "ticker": "FHI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "POWL",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "TOST",
+      "ticker": "APH",
       "failed": [
         "Radar"
       ]
@@ -177,7 +144,7 @@
       ]
     },
     {
-      "ticker": "EXPD",
+      "ticker": "CBOE",
       "failed": [
         "Radar"
       ]
@@ -190,12 +157,6 @@
     },
     {
       "ticker": "WTS",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "GRMN",
       "failed": [
         "Radar"
       ]
