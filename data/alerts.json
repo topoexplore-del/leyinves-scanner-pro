@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04 04:35:47 (Hora Colombia)",
+  "checked_at": "2026-12-04 06:09:13 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
@@ -10,40 +10,20 @@
     "drawdown_52w_pct": -5.12,
     "realized_vol_20d": 31.5
   },
-  "confirmed": 4,
+  "confirmed": 2,
   "signals": [
-    {
-      "ticker": "APA",
-      "composite": 100,
-      "prob": 95,
-      "buffett": 95,
-      "mos": 12.6,
-      "rs_rank": 46,
-      "zones": {
-        "entry": 47.53,
-        "tp1": 49.18,
-        "tp2": 50.83,
-        "sl": 45.05
-      },
-      "periods": [
-        "1 Semana",
-        "3 Meses",
-        "6 Meses",
-        "1 A\u00f1o"
-      ]
-    },
     {
       "ticker": "TOST",
       "composite": 85,
       "prob": 95,
       "buffett": 35,
-      "mos": -74.4,
-      "rs_rank": 43,
+      "mos": -74.8,
+      "rs_rank": 24,
       "zones": {
-        "entry": 34.65,
-        "tp1": 36.07,
-        "tp2": 37.49,
-        "sl": 32.52
+        "entry": 35.18,
+        "tp1": 36.69,
+        "tp2": 38.2,
+        "sl": 32.91
       },
       "periods": [
         "1 Semana",
@@ -52,50 +32,32 @@
       ]
     },
     {
-      "ticker": "SEZL",
-      "composite": 85,
+      "ticker": "DGX",
+      "composite": 76,
       "prob": 95,
-      "buffett": 85,
-      "mos": -80.0,
+      "buffett": 40,
+      "mos": -52.7,
       "rs_rank": 49,
       "zones": {
-        "entry": 152.09,
-        "tp1": 162.29,
-        "tp2": 172.49,
-        "sl": 136.79
+        "entry": 262.85,
+        "tp1": 268.53,
+        "tp2": 274.21,
+        "sl": 254.33
       },
       "periods": [
-        "1 Semana",
-        "1 Mes",
-        "3 Meses",
-        "6 Meses",
-        "1 A\u00f1o"
-      ]
-    },
-    {
-      "ticker": "RUSHA",
-      "composite": 65,
-      "prob": 95,
-      "buffett": 25,
-      "mos": -31.2,
-      "rs_rank": 23,
-      "zones": {
-        "entry": 46.92,
-        "tp1": 48.39,
-        "tp2": 49.86,
-        "sl": 44.72
-      },
-      "periods": [
-        "1 Semana",
-        "1 Mes",
-        "3 Meses",
-        "6 Meses"
+        "3 Meses"
       ]
     }
   ],
   "watchlist": [
     {
-      "ticker": "NEM",
+      "ticker": "EOG",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "APA",
       "failed": [
         "Radar"
       ]
@@ -107,39 +69,45 @@
       ]
     },
     {
-      "ticker": "CTSH",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "CF",
       "failed": [
         "Radar"
       ]
     },
     {
+      "ticker": "COP",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "OKE",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "AR",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "META",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "STZ",
+      "ticker": "ACN",
       "failed": [
-        "Radar"
+        "Entry Zones"
       ]
     },
     {
@@ -149,37 +117,25 @@
       ]
     },
     {
-      "ticker": "CBOE",
+      "ticker": "TER",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "POWL",
+      "ticker": "APH",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "WTS",
+      "ticker": "RSI",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "GRMN",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "CRS",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "YMM",
+      "ticker": "SEZL",
       "failed": [
         "Radar"
       ]
