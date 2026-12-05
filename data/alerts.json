@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04 17:26:13 (Hora Colombia)",
+  "checked_at": "2026-12-04 22:22:29 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,8 +10,45 @@
     "drawdown_52w_pct": -6.55,
     "realized_vol_20d": 27.8
   },
-  "confirmed": 0,
-  "signals": [],
+  "confirmed": 2,
+  "signals": [
+    {
+      "ticker": "TOST",
+      "composite": 85,
+      "prob": 95,
+      "buffett": 35,
+      "mos": -74.8,
+      "rs_rank": 80,
+      "zones": {
+        "entry": 35.18,
+        "tp1": 36.69,
+        "tp2": 38.2,
+        "sl": 32.91
+      },
+      "periods": [
+        "1 Semana",
+        "3 Meses",
+        "6 Meses"
+      ]
+    },
+    {
+      "ticker": "DGX",
+      "composite": 76,
+      "prob": 95,
+      "buffett": 40,
+      "mos": -52.7,
+      "rs_rank": 88,
+      "zones": {
+        "entry": 262.85,
+        "tp1": 268.53,
+        "tp2": 274.21,
+        "sl": 254.33
+      },
+      "periods": [
+        "3 Meses"
+      ]
+    }
+  ],
   "watchlist": [
     {
       "ticker": "EOG",
@@ -23,12 +60,6 @@
       "ticker": "APA",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "BBY",
-      "failed": [
-        "Analysis"
       ]
     },
     {
@@ -74,6 +105,12 @@
       ]
     },
     {
+      "ticker": "BBY",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
       "ticker": "POWL",
       "failed": [
         "Radar"
@@ -92,13 +129,13 @@
       ]
     },
     {
-      "ticker": "TOST",
+      "ticker": "RSI",
       "failed": [
-        "RS (r\u00e9gimen neutral)"
+        "Radar"
       ]
     },
     {
-      "ticker": "RSI",
+      "ticker": "SEZL",
       "failed": [
         "Radar"
       ]
