@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07 23:07:14 (Hora Colombia)",
+  "checked_at": "2026-12-08 02:40:55 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,20 +10,20 @@
     "drawdown_52w_pct": -7.44,
     "realized_vol_20d": 27.9
   },
-  "confirmed": 2,
+  "confirmed": 3,
   "signals": [
     {
-      "ticker": "TOST",
+      "ticker": "GWW",
       "composite": 85,
       "prob": 95,
-      "buffett": 35,
-      "mos": -74.8,
-      "rs_rank": 80,
+      "buffett": 70,
+      "mos": -79.0,
+      "rs_rank": 89,
       "zones": {
-        "entry": 35.18,
-        "tp1": 36.69,
-        "tp2": 38.2,
-        "sl": 32.91
+        "entry": 1457.75,
+        "tp1": 1491.58,
+        "tp2": 1525.41,
+        "sl": 1407.01
       },
       "periods": [
         "1 Semana",
@@ -36,16 +36,36 @@
       "composite": 76,
       "prob": 95,
       "buffett": 40,
-      "mos": -52.7,
-      "rs_rank": 88,
+      "mos": -53.7,
+      "rs_rank": 90,
       "zones": {
-        "entry": 262.85,
-        "tp1": 268.53,
-        "tp2": 274.21,
-        "sl": 254.33
+        "entry": 268.91,
+        "tp1": 274.66,
+        "tp2": 280.41,
+        "sl": 260.29
       },
       "periods": [
+        "1 Semana",
+        "1 Mes",
         "3 Meses"
+      ]
+    },
+    {
+      "ticker": "EL",
+      "composite": 56,
+      "prob": 95,
+      "buffett": 35,
+      "mos": -86.0,
+      "rs_rank": 87,
+      "zones": {
+        "entry": 112.28,
+        "tp1": 116.16,
+        "tp2": 120.04,
+        "sl": 106.46
+      },
+      "periods": [
+        "3 Meses",
+        "6 Meses"
       ]
     }
   ],
@@ -57,13 +77,19 @@
       ]
     },
     {
-      "ticker": "APA",
+      "ticker": "VLO",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "CF",
+      "ticker": "BBY",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "SHEL",
       "failed": [
         "Radar"
       ]
@@ -77,17 +103,17 @@
     {
       "ticker": "OKE",
       "failed": [
-        "Radar"
+        "RS (r\u00e9gimen neutral)"
       ]
     },
     {
-      "ticker": "AR",
+      "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "NXPI",
+      "ticker": "META",
       "failed": [
         "Radar"
       ]
@@ -105,37 +131,31 @@
       ]
     },
     {
-      "ticker": "BBY",
+      "ticker": "STZ",
       "failed": [
-        "Analysis"
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "RDDT",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "FHI",
+      "failed": [
+        "Entry Zones"
+      ]
+    },
+    {
+      "ticker": "STLD",
+      "failed": [
+        "Radar"
       ]
     },
     {
       "ticker": "POWL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "TER",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "APH",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "RSI",
       "failed": [
         "Radar"
       ]
