@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12 02:30:52 (Hora Colombia)",
+  "checked_at": "2026-12-12 06:44:06 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -13,20 +13,21 @@
   "confirmed": 2,
   "signals": [
     {
-      "ticker": "GD",
-      "composite": 75,
+      "ticker": "BMI",
+      "composite": 68,
       "prob": 95,
-      "buffett": 50,
-      "mos": -47.9,
-      "rs_rank": 82,
+      "buffett": 80,
+      "mos": -70.2,
+      "rs_rank": 97,
       "zones": {
-        "entry": 374.97,
-        "tp1": 382.0,
-        "tp2": 389.03,
-        "sl": 364.43
+        "entry": 156.52,
+        "tp1": 162.78,
+        "tp2": 169.04,
+        "sl": 147.13
       },
       "periods": [
-        "3 Meses"
+        "3 Meses",
+        "6 Meses"
       ]
     },
     {
@@ -34,7 +35,7 @@
       "composite": 66,
       "prob": 95,
       "buffett": 5,
-      "mos": -50.8,
+      "mos": -51.0,
       "rs_rank": 97,
       "zones": {
         "entry": 28.81,
@@ -51,19 +52,13 @@
   ],
   "watchlist": [
     {
-      "ticker": "SHEL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "OKE",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "META",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "PDD",
       "failed": [
         "Radar"
       ]
@@ -75,7 +70,25 @@
       ]
     },
     {
+      "ticker": "SEZL",
+      "failed": [
+        "Entry Zones"
+      ]
+    },
+    {
       "ticker": "CBOE",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "CRS",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "YMM",
       "failed": [
         "Radar"
       ]
@@ -87,21 +100,21 @@
       ]
     },
     {
-      "ticker": "ABNB",
-      "failed": [
-        "Analysis"
-      ]
-    },
-    {
       "ticker": "PLTR",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "FTNT",
+      "ticker": "QLYS",
       "failed": [
-        "Analysis"
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "CORT",
+      "failed": [
+        "Radar"
       ]
     },
     {
@@ -111,31 +124,19 @@
       ]
     },
     {
-      "ticker": "DOCU",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "REGN",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PBA",
+      "ticker": "RCL",
       "failed": [
         "Analysis"
       ]
     },
     {
-      "ticker": "CMCSA",
+      "ticker": "UDR",
       "failed": [
-        "Radar"
+        "Analysis"
       ]
     },
     {
-      "ticker": "ICE",
+      "ticker": "MTCH",
       "failed": [
         "Analysis"
       ]
