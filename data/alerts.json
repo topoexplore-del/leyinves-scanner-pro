@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-15 11:07:11 (Hora Colombia)",
+  "checked_at": "2026-12-16 02:21:43 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 695.17,
-    "spy_sma200": 733.4,
-    "spy_vs_sma200_pct": -5.21,
-    "drawdown_52w_pct": -10.77,
-    "realized_vol_20d": 27.3
+    "spy_price": 697.43,
+    "spy_sma200": 733.32,
+    "spy_vs_sma200_pct": -4.89,
+    "drawdown_52w_pct": -10.48,
+    "realized_vol_20d": 27.9
   },
-  "confirmed": 2,
+  "confirmed": 1,
   "signals": [
     {
       "ticker": "GD",
@@ -27,25 +27,6 @@
       },
       "periods": [
         "3 Meses"
-      ]
-    },
-    {
-      "ticker": "SARO",
-      "composite": 66,
-      "prob": 95,
-      "buffett": 5,
-      "mos": -51.5,
-      "rs_rank": 98,
-      "zones": {
-        "entry": 29.24,
-        "tp1": 30.14,
-        "tp2": 31.04,
-        "sl": 27.89
-      },
-      "periods": [
-        "1 Mes",
-        "3 Meses",
-        "6 Meses"
       ]
     }
   ],
@@ -76,12 +57,6 @@
     },
     {
       "ticker": "KEYS",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PLTR",
       "failed": [
         "Radar"
       ]
