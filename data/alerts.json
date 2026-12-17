@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-16 21:17:35 (Hora Colombia)",
+  "checked_at": "2026-12-17 14:38:52 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 688.57,
-    "spy_sma200": 733.36,
-    "spy_vs_sma200_pct": -6.11,
-    "drawdown_52w_pct": -11.62,
-    "realized_vol_20d": 27.5
+    "spy_price": 716.01,
+    "spy_sma200": 733.65,
+    "spy_vs_sma200_pct": -2.4,
+    "drawdown_52w_pct": -8.1,
+    "realized_vol_20d": 29.9
   },
   "confirmed": 0,
   "signals": [],
@@ -80,7 +80,19 @@
       ]
     },
     {
+      "ticker": "MPWR",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "PLTR",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "AVGO",
       "failed": [
         "Radar"
       ]
@@ -89,18 +101,6 @@
       "ticker": "CORT",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "REGN",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "SARO",
-      "failed": [
-        "RS (r\u00e9gimen neutral)"
       ]
     }
   ]
