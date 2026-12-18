@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17 19:21:01 (Hora Colombia)",
+  "checked_at": "2026-12-17 20:18:43 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,23 +10,53 @@
     "drawdown_52w_pct": -7.69,
     "realized_vol_20d": 30.5
   },
-  "confirmed": 0,
-  "signals": [],
+  "confirmed": 1,
+  "signals": [
+    {
+      "ticker": "DGX",
+      "composite": 76,
+      "prob": 95,
+      "buffett": 40,
+      "mos": -53.4,
+      "rs_rank": 86,
+      "zones": {
+        "entry": 266.85,
+        "tp1": 272.54,
+        "tp2": 278.23,
+        "sl": 258.31
+      },
+      "periods": [
+        "3 Meses"
+      ]
+    }
+  ],
   "watchlist": [
     {
       "ticker": "MU",
       "failed": [
-        "Radar"
+        "Earnings en 0d (blackout)"
       ]
     },
     {
       "ticker": "MU",
+      "failed": [
+        "Earnings en 0d (blackout)"
+      ]
+    },
+    {
+      "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
     },
     {
       "ticker": "META",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
@@ -44,7 +74,7 @@
       ]
     },
     {
-      "ticker": "RSI",
+      "ticker": "TER",
       "failed": [
         "Radar"
       ]
@@ -68,12 +98,6 @@
       ]
     },
     {
-      "ticker": "CSCO",
-      "failed": [
-        "Analysis"
-      ]
-    },
-    {
       "ticker": "ANET",
       "failed": [
         "Radar"
@@ -93,12 +117,6 @@
     },
     {
       "ticker": "AVGO",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "CORT",
       "failed": [
         "Radar"
       ]
