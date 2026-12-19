@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18 19:13:06 (Hora Colombia)",
+  "checked_at": "2026-12-18 20:16:11 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,22 +10,41 @@
     "drawdown_52w_pct": -6.64,
     "realized_vol_20d": 29.9
   },
-  "confirmed": 1,
+  "confirmed": 2,
   "signals": [
+    {
+      "ticker": "NDAQ",
+      "composite": 76,
+      "prob": 95,
+      "buffett": 70,
+      "mos": -61.9,
+      "rs_rank": 94,
+      "zones": {
+        "entry": 109.67,
+        "tp1": 112.26,
+        "tp2": 114.85,
+        "sl": 105.78
+      },
+      "periods": [
+        "3 Meses",
+        "6 Meses"
+      ]
+    },
     {
       "ticker": "DGX",
       "composite": 76,
       "prob": 95,
       "buffett": 40,
-      "mos": -53.4,
-      "rs_rank": 86,
+      "mos": -53.9,
+      "rs_rank": 87,
       "zones": {
-        "entry": 266.85,
-        "tp1": 272.54,
-        "tp2": 278.23,
-        "sl": 258.31
+        "entry": 269.66,
+        "tp1": 275.24,
+        "tp2": 280.82,
+        "sl": 261.29
       },
       "periods": [
+        "1 Semana",
         "3 Meses"
       ]
     }
@@ -38,15 +57,51 @@
       ]
     },
     {
-      "ticker": "MU",
+      "ticker": "SQM",
       "failed": [
-        "Earnings en 0d (blackout)"
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "SMCI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "VLO",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NEM",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "QNST",
+      "failed": [
+        "Analysis"
       ]
     },
     {
       "ticker": "MU",
       "failed": [
-        "Earnings en 0d (blackout)"
+        "RS (r\u00e9gimen neutral)"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "failed": [
+        "RS (r\u00e9gimen neutral)"
+      ]
+    },
+    {
+      "ticker": "OKE",
+      "failed": [
+        "Radar"
       ]
     },
     {
@@ -74,12 +129,6 @@
       ]
     },
     {
-      "ticker": "PDD",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "POWL",
       "failed": [
         "Radar"
@@ -87,36 +136,6 @@
     },
     {
       "ticker": "TER",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "CRS",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "YMM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "KEYS",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "ANET",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MPWR",
       "failed": [
         "Radar"
       ]
