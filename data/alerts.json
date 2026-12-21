@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-18 20:16:11 (Hora Colombia)",
+  "checked_at": "2026-12-21 17:29:15 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 727.39,
-    "spy_sma200": 733.92,
-    "spy_vs_sma200_pct": -0.89,
-    "drawdown_52w_pct": -6.64,
-    "realized_vol_20d": 29.9
+    "spy_price": 731.48,
+    "spy_sma200": 731.88,
+    "spy_vs_sma200_pct": -0.05,
+    "drawdown_52w_pct": -5.8,
+    "realized_vol_20d": 26.7
   },
-  "confirmed": 2,
+  "confirmed": 3,
   "signals": [
     {
       "ticker": "NDAQ",
@@ -46,6 +46,25 @@
       "periods": [
         "1 Semana",
         "3 Meses"
+      ]
+    },
+    {
+      "ticker": "SARO",
+      "composite": 66,
+      "prob": 95,
+      "buffett": 5,
+      "mos": -50.3,
+      "rs_rank": 96,
+      "zones": {
+        "entry": 28.53,
+        "tp1": 29.35,
+        "tp2": 30.17,
+        "sl": 27.3
+      },
+      "periods": [
+        "1 Mes",
+        "3 Meses",
+        "6 Meses"
       ]
     }
   ],
