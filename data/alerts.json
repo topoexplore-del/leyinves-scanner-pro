@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22 20:10:47 (Hora Colombia)",
+  "checked_at": "2026-12-22 21:04:52 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,158 +10,8 @@
     "drawdown_52w_pct": -5.8,
     "realized_vol_20d": 26.7
   },
-  "confirmed": 8,
-  "signals": [
-    {
-      "ticker": "SEZL",
-      "composite": 85,
-      "prob": 95,
-      "buffett": 85,
-      "mos": -80.7,
-      "rs_rank": 99,
-      "zones": {
-        "entry": 157.13,
-        "tp1": 168.18,
-        "tp2": 179.23,
-        "sl": 140.56
-      },
-      "periods": [
-        "1 Semana",
-        "1 Mes",
-        "3 Meses",
-        "6 Meses",
-        "1 A\u00f1o"
-      ]
-    },
-    {
-      "ticker": "CBOE",
-      "composite": 85,
-      "prob": 95,
-      "buffett": 85,
-      "mos": -63.5,
-      "rs_rank": 99,
-      "zones": {
-        "entry": 367.38,
-        "tp1": 378.41,
-        "tp2": 389.44,
-        "sl": 350.83
-      },
-      "periods": [
-        "3 Meses",
-        "6 Meses"
-      ]
-    },
-    {
-      "ticker": "YMM",
-      "composite": 81,
-      "prob": 95,
-      "buffett": 85,
-      "mos": 0.2,
-      "rs_rank": 92,
-      "zones": {
-        "entry": 9.33,
-        "tp1": 9.63,
-        "tp2": 9.93,
-        "sl": 8.88
-      },
-      "periods": [
-        "3 Meses",
-        "6 Meses",
-        "1 A\u00f1o"
-      ]
-    },
-    {
-      "ticker": "NDAQ",
-      "composite": 76,
-      "prob": 95,
-      "buffett": 70,
-      "mos": -62.2,
-      "rs_rank": 94,
-      "zones": {
-        "entry": 111.47,
-        "tp1": 114.1,
-        "tp2": 116.73,
-        "sl": 107.53
-      },
-      "periods": [
-        "1 Mes",
-        "3 Meses",
-        "6 Meses"
-      ]
-    },
-    {
-      "ticker": "DGX",
-      "composite": 76,
-      "prob": 95,
-      "buffett": 40,
-      "mos": -53.9,
-      "rs_rank": 87,
-      "zones": {
-        "entry": 270.17,
-        "tp1": 275.64,
-        "tp2": 281.11,
-        "sl": 261.97
-      },
-      "periods": [
-        "1 Semana",
-        "3 Meses"
-      ]
-    },
-    {
-      "ticker": "GD",
-      "composite": 75,
-      "prob": 95,
-      "buffett": 50,
-      "mos": -45.9,
-      "rs_rank": 76,
-      "zones": {
-        "entry": 365.22,
-        "tp1": 372.57,
-        "tp2": 379.92,
-        "sl": 354.2
-      },
-      "periods": [
-        "1 Mes",
-        "3 Meses"
-      ]
-    },
-    {
-      "ticker": "BMI",
-      "composite": 68,
-      "prob": 95,
-      "buffett": 80,
-      "mos": -70.2,
-      "rs_rank": 95,
-      "zones": {
-        "entry": 156.18,
-        "tp1": 162.38,
-        "tp2": 168.58,
-        "sl": 146.88
-      },
-      "periods": [
-        "3 Meses",
-        "6 Meses"
-      ]
-    },
-    {
-      "ticker": "SPGI",
-      "composite": 64,
-      "prob": 95,
-      "buffett": 90,
-      "mos": -65.3,
-      "rs_rank": 90,
-      "zones": {
-        "entry": 458.0,
-        "tp1": 469.11,
-        "tp2": 480.22,
-        "sl": 441.33
-      },
-      "periods": [
-        "3 Meses",
-        "6 Meses"
-      ]
-    }
-  ],
+  "confirmed": 0,
+  "signals": [],
   "watchlist": [
     {
       "ticker": "NVDA",
@@ -178,7 +28,7 @@
     {
       "ticker": "MU",
       "failed": [
-        "RS (r\u00e9gimen neutral)"
+        "Radar"
       ]
     },
     {
@@ -188,9 +38,21 @@
       ]
     },
     {
+      "ticker": "BVN",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "MU",
       "failed": [
-        "RS (r\u00e9gimen neutral)"
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "failed": [
+        "Radar"
       ]
     },
     {
@@ -218,12 +80,6 @@
       ]
     },
     {
-      "ticker": "HL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "QNST",
       "failed": [
         "Analysis"
@@ -242,13 +98,7 @@
       ]
     },
     {
-      "ticker": "OKE",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "ENS",
+      "ticker": "SHEL",
       "failed": [
         "Radar"
       ]
