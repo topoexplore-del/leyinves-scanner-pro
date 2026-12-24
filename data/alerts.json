@@ -1,36 +1,17 @@
 {
-  "checked_at": "2026-12-23 15:32:14 (Hora Colombia)",
+  "checked_at": "2026-12-23 20:17:02 (Hora Colombia)",
   "regime": {
-    "regime": "BULL",
-    "icon": "\ud83d\udfe2",
-    "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
-    "spy_price": 733.19,
-    "spy_sma200": 732.19,
-    "spy_vs_sma200_pct": 0.14,
-    "drawdown_52w_pct": -5.58,
-    "realized_vol_20d": 21.0
+    "regime": "NEUTRAL",
+    "icon": "\ud83d\udfe1",
+    "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
+    "spy_price": 728.7,
+    "spy_sma200": 732.17,
+    "spy_vs_sma200_pct": -0.47,
+    "drawdown_52w_pct": -6.16,
+    "realized_vol_20d": 21.1
   },
-  "confirmed": 1,
-  "signals": [
-    {
-      "ticker": "GD",
-      "composite": 75,
-      "prob": 95,
-      "buffett": 50,
-      "mos": -47.0,
-      "rs_rank": 0,
-      "zones": {
-        "entry": 372.65,
-        "tp1": 380.09,
-        "tp2": 387.53,
-        "sl": 361.49
-      },
-      "periods": [
-        "1 Mes",
-        "3 Meses"
-      ]
-    }
-  ],
+  "confirmed": 0,
+  "signals": [],
   "watchlist": [
     {
       "ticker": "SMCI",
