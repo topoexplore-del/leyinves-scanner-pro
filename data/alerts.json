@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25 20:01:35 (Hora Colombia)",
+  "checked_at": "2026-12-25 20:49:52 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
@@ -17,13 +17,13 @@
       "composite": 69,
       "prob": 95,
       "buffett": 85,
-      "mos": -69.2,
-      "rs_rank": 0,
+      "mos": -69.4,
+      "rs_rank": 76,
       "zones": {
-        "entry": 182.47,
-        "tp1": 186.99,
-        "tp2": 191.51,
-        "sl": 175.69
+        "entry": 184.06,
+        "tp1": 188.37,
+        "tp2": 192.68,
+        "sl": 177.59
       },
       "periods": [
         "1 Mes"
@@ -33,24 +33,6 @@
   "watchlist": [
     {
       "ticker": "SMCI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "SQM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MU",
       "failed": [
         "Radar"
       ]
@@ -80,24 +62,6 @@
       ]
     },
     {
-      "ticker": "NEM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "HL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "AA",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "PBR",
       "failed": [
         "Radar"
@@ -117,6 +81,42 @@
     },
     {
       "ticker": "COP",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "OKE",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "MATX",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "RDDT",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "PDD",
       "failed": [
         "Radar"
       ]
