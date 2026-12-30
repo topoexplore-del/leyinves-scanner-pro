@@ -1,35 +1,17 @@
 {
-  "checked_at": "2026-12-29 16:48:59 (Hora Colombia)",
+  "checked_at": "2026-12-29 21:26:22 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
     "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
-    "spy_price": 736.27,
-    "spy_sma200": 733.66,
-    "spy_vs_sma200_pct": 0.36,
-    "drawdown_52w_pct": -5.19,
-    "realized_vol_20d": 20.5
+    "spy_price": 738.58,
+    "spy_sma200": 733.25,
+    "spy_vs_sma200_pct": 0.73,
+    "drawdown_52w_pct": -4.89,
+    "realized_vol_20d": 20.6
   },
-  "confirmed": 1,
-  "signals": [
-    {
-      "ticker": "A",
-      "composite": 69,
-      "prob": 95,
-      "buffett": 85,
-      "mos": -69.4,
-      "rs_rank": 76,
-      "zones": {
-        "entry": 184.06,
-        "tp1": 188.37,
-        "tp2": 192.68,
-        "sl": 177.59
-      },
-      "periods": [
-        "1 Mes"
-      ]
-    }
-  ],
+  "confirmed": 0,
+  "signals": [],
   "watchlist": [
     {
       "ticker": "SMCI",
